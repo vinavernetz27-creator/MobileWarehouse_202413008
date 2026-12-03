@@ -27,7 +27,7 @@ export default function HomeScreen() {
       <View style={styles.header}>
         <View>
           <Text style={styles.smallText}>
-            MOBILE WAREHOUSE
+           PT.202413008
           </Text>
 
           <Text style={styles.title}>
@@ -49,8 +49,7 @@ export default function HomeScreen() {
         </Text>
 
         <Text style={styles.welcomeDescription}>
-          Selamat datang di Mobile Warehouse
-          Management System.
+          Selamat datang di PT.202413008
         </Text>
       </View>
 
@@ -61,19 +60,19 @@ export default function HomeScreen() {
       <View style={styles.statsContainer}>
         <View style={styles.statCard}>
           <Text style={styles.statIcon}>📦</Text>
-          <Text style={styles.statNumber}>120</Text>
+          <Text style={styles.statNumber}>150</Text>
           <Text style={styles.statLabel}>Barang</Text>
         </View>
 
         <View style={styles.statCard}>
           <Text style={styles.statIcon}>📥</Text>
-          <Text style={styles.statNumber}>35</Text>
+          <Text style={styles.statNumber}>45</Text>
           <Text style={styles.statLabel}>Barang Masuk</Text>
         </View>
 
         <View style={styles.statCard}>
           <Text style={styles.statIcon}>📤</Text>
-          <Text style={styles.statNumber}>18</Text>
+          <Text style={styles.statNumber}>25</Text>
           <Text style={styles.statLabel}>Barang Keluar</Text>
         </View>
       </View>
@@ -157,14 +156,14 @@ const styles = StyleSheet.create({
   smallText: {
     fontSize: 11,
     fontWeight: '700',
-    color: '#2878b5',
+    color: '#8128b5',
     letterSpacing: 1,
   },
 
   title: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#3e174d',
     marginTop: 3,
   },
 
@@ -182,7 +181,7 @@ const styles = StyleSheet.create({
   },
 
   welcomeCard: {
-    backgroundColor: '#1769aa',
+    backgroundColor: '#eb25ca',
     borderRadius: 18,
     padding: 22,
     marginBottom: 25,
@@ -204,7 +203,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 18,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#42174d',
     marginBottom: 14,
   },
 
@@ -230,12 +229,12 @@ const styles = StyleSheet.create({
   statNumber: {
     fontSize: 20,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#4d174d',
   },
 
   statLabel: {
     fontSize: 11,
-    color: '#6b7280',
+    color: '#766b80',
     marginTop: 4,
     textAlign: 'center',
   },
@@ -261,12 +260,12 @@ const styles = StyleSheet.create({
   menuTitle: {
     fontSize: 15,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#4d1740',
   },
 
   menuDescription: {
     fontSize: 12,
-    color: '#6b7280',
+    color: '#806b7e',
     marginTop: 3,
   },
 
@@ -280,25 +279,25 @@ const styles = StyleSheet.create({
   infoTitle: {
     fontSize: 15,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#4b174d',
     marginBottom: 8,
   },
 
   infoText: {
     fontSize: 13,
-    color: '#6b7280',
+    color: '#806b7d',
     lineHeight: 20,
   },
 
   footer: {
     textAlign: 'center',
-    color: '#7b8794',
+    color: '#947b94',
     fontSize: 12,
   },
 
   version: {
     textAlign: 'center',
-    color: '#a0a9b2',
+    color: '#b0a0b2',
     fontSize: 11,
     marginTop: 5,
     marginBottom: 30,

@@ -14,8 +14,8 @@ export default function ProfileScreen() {
           <Text style={styles.avatarText}>M</Text>
         </View>
 
-        <Text style={styles.name}>Mahasiswa</Text>
-        <Text style={styles.nim}>202601001</Text>
+        <Text style={styles.name}>Siti Nuraeni Muffidah</Text>
+        <Text style={styles.nim}>202413008</Text>
         <Text style={styles.prodi}>Sistem Informasi</Text>
       </View>
 
@@ -24,12 +24,12 @@ export default function ProfileScreen() {
 
         <View style={styles.row}>
           <Text style={styles.label}>Nama</Text>
-          <Text style={styles.value}>Mahasiswa</Text>
+          <Text style={styles.value}>Siti Nuraeni Muffidah</Text>
         </View>
 
         <View style={styles.row}>
           <Text style={styles.label}>NIM</Text>
-          <Text style={styles.value}>202601001</Text>
+          <Text style={styles.value}>202413008</Text>
         </View>
 
         <View style={styles.row}>
@@ -66,7 +66,7 @@ const styles = StyleSheet.create({
     width: 90,
     height: 90,
     borderRadius: 45,
-    backgroundColor: '#1769aa',
+    backgroundColor: '#7b17aa',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 12,
@@ -79,16 +79,16 @@ const styles = StyleSheet.create({
   name: {
     fontSize: 22,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#4d174d',
   },
   nim: {
     fontSize: 13,
-    color: '#2878b5',
+    color: '#9928b5',
     marginTop: 4,
   },
   prodi: {
     fontSize: 13,
-    color: '#6b7280',
+    color: '#806b80',
     marginTop: 3,
   },
   card: {
@@ -100,7 +100,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 16,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#44174d',
     marginBottom: 15,
   },
   row: {
@@ -112,16 +112,16 @@ const styles = StyleSheet.create({
   },
   label: {
     fontSize: 12,
-    color: '#6b7280',
+    color: '#806b79',
   },
   value: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#17324d',
+    color: '#4b174d',
   },
   description: {
     fontSize: 13,
     lineHeight: 21,
-    color: '#6b7280',
+    color: '#7f6b80',
   },
 });

@@ -13,6 +13,11 @@ const products = [
   { id: '2', code: 'BRG002', name: 'Keyboard Mechanical', category: 'Aksesoris', stock: 30 },
   { id: '3', code: 'BRG003', name: 'Mouse Wireless', category: 'Aksesoris', stock: 45 },
   { id: '4', code: 'BRG004', name: 'Monitor 24 Inch', category: 'Elektronik', stock: 12 },
+  { id: '5', code: 'BRG005', name: 'Printer Epson', category: 'Elektronik', stock: 10 },
+  { id: '6', code: 'BRG006', name: 'Keyboard Logitech', category: 'Aksesoris', stock: 15 },
+  { id: '7', code: 'BRG007', name: 'Mouse Wireless', category: 'Aksesoris', stock: 20 },
+  { id: '8', code: 'BRG008', name: 'Monitor Samsung', category: 'Elektronik', stock: 8 },
+  { id: '9', code: 'BRG009', name: 'Flashdisk Sandisk', category: 'Elektronik', stock: 25 },
 ];
 
 export default function ProductScreen() {
