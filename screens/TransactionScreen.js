@@ -58,11 +58,11 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#4b174d',
   },
   subtitle: {
     fontSize: 13,
-    color: '#6b7280',
+    color: '#796b80',
     marginTop: 5,
     marginBottom: 25,
   },
@@ -94,7 +94,7 @@ const styles = StyleSheet.create({
   total: {
     fontSize: 13,
     fontWeight: '700',
-    color: '#1769aa',
+    color: '#aa17a3',
     marginTop: 8,
   },
   infoCard: {
@@ -106,11 +106,11 @@ const styles = StyleSheet.create({
   infoTitle: {
     fontSize: 15,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#35174d',
   },
   infoText: {
     fontSize: 13,
-    color: '#6b7280',
+    color: '#7b6b80',
     marginTop: 7,
     lineHeight: 20,
   },

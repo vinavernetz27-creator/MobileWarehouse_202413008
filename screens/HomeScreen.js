@@ -45,7 +45,7 @@ export default function HomeScreen() {
 
       <View style={styles.welcomeCard}>
         <Text style={styles.welcome}>
-          Halo, Mahasiswa!
+          Halo, Siti Nuraeni Muffidah!
         </Text>
 
         <Text style={styles.welcomeDescription}>

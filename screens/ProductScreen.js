@@ -74,18 +74,18 @@ export default function ProductScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f4f7fb',
+    backgroundColor: '#f8f4fb',
     paddingHorizontal: 20,
     paddingTop: 55,
   },
   title: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#42174d',
   },
   subtitle: {
     fontSize: 13,
-    color: '#6b7280',
+    color: '#786b80',
     marginTop: 5,
   },
   card: {
@@ -114,17 +114,17 @@ const styles = StyleSheet.create({
   code: {
     fontSize: 10,
     fontWeight: '700',
-    color: '#2878b5',
+    color: '#b528ae',
   },
   name: {
     fontSize: 14,
     fontWeight: '800',
-    color: '#17324d',
+    color: '#49174d',
     marginTop: 2,
   },
   category: {
     fontSize: 11,
-    color: '#6b7280',
+    color: '#796b80',
     marginTop: 3,
   },
   stockBox: {
@@ -134,10 +134,10 @@ const styles = StyleSheet.create({
   stockNumber: {
     fontSize: 20,
     fontWeight: '800',
-    color: '#1769aa',
+    color: '#8d17aa',
   },
   stockText: {
     fontSize: 10,
-    color: '#6b7280',
+    color: '#756b80',
   },
 });
